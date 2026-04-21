@@ -1,0 +1,39 @@
+body {
+    margin: 0;
+    font-family: Tahoma, sans-serif;
+    background-color: #fce4ec;
+    text-align: center;
+}
+
+header {
+    background-color: #ad1457;
+    color: white;
+    padding: 20px;
+}
+
+nav {
+    background-color: #c2185b;
+    padding: 12px;
+}
+
+nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+section {
+    padding: 30px;
+    font-size: 18px;
+}
+
+footer {
+    background-color: #ad1457;
+    color: white;
+    padding: 10px;
+}
